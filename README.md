@@ -1,42 +1,74 @@
-PortFlow – Commercial Port Management System
-Project Type: Web Application
-Technologies: PHP, MySQL, HTML, CSS, JavaScript
-Development Environment: XAMPP
+# PortFlow – Commercial Port Management System
 
-Project Overview
-PortFlow is a web-based Commercial Port Management System designed to help organize and manage essential port operations. The system provides a centralized platform for managing ships, cargo, containers, warehouses, employees, invoices, and payments.
+**Project Type:** Web Application  
+**Technologies:** PHP, MySQL, HTML, CSS, JavaScript  
+**Development Environment:** XAMPP
 
-The main goal of PortFlow is to improve the organization of port activities, simplify information management, and provide an accessible dashboard for monitoring port operations.
+## Project Overview
 
-Main Features
-User login and logout.
-Administrator dashboard.
-Dashboard summary cards.
-View the latest registered ships.
-Register new ships.
-View and manage ship information.
-MySQL database structure for different port management modules.
-Responsive interface for easier navigation.
-System Modules
-The database is designed to support the following modules:
+PortFlow is a web-based Commercial Port Management System designed to organize and manage essential port operations.
 
-Ship Management: Store vessel information, arrival dates, departure dates, and status.
-Cargo Management: Organize cargo details, weight, origin, destination, and status.
-Container Management: Store container numbers, sizes, types, locations, and statuses.
-Warehouse Management: Manage warehouse capacity and occupancy.
-Employee Management: Store employee information, job titles, and departments.
-Invoice Management: Organize invoices, amounts, due dates, and payment status.
-Payment Management: Maintain payment-related records.
-Note: The current prototype provides the initial dashboard, authentication, and ship management foundation. The remaining operational modules are represented in the database structure and can be completed in future development.
+The system provides a centralized platform for managing ships and storing important port-related information. Its main goal is to simplify port operations, improve data organization, and provide an accessible interface for monitoring activities.
 
-Technologies Used
-Backend: PHP 8.1+
-Database: MySQL 5.7+ / MariaDB
-Frontend: HTML5, CSS3, JavaScript
-Interface: Bootstrap
-Database Connection: PDO
-Local Server: XAMPP
-Project Structure
+## Main Features
+
+- User login and logout.
+- Administrator dashboard.
+- Dashboard summary cards.
+- View registered ships.
+- Register new ships.
+- View and manage ship information.
+- MySQL database integration.
+- Organized navigation interface.
+
+## System Modules
+
+The project database is designed to support different port management modules:
+
+### 1. Ship Management
+- Store ship information.
+- Record arrival and departure dates.
+- Track ship status.
+
+### 2. Cargo Management
+- Store cargo details.
+- Record cargo weight, origin, and destination.
+- Track cargo status.
+
+### 3. Container Management
+- Store container numbers and types.
+- Manage container sizes and locations.
+- Track container availability.
+
+### 4. Warehouse Management
+- Store warehouse information.
+- Monitor warehouse capacity and occupancy.
+
+### 5. Employee Management
+- Store employee information.
+- Organize job titles and departments.
+
+### 6. Invoice Management
+- Store invoice details.
+- Track amounts, due dates, and payment status.
+
+### 7. Payment Management
+- Maintain payment records.
+- Track payment information.
+
+**Note:** The current prototype provides the initial dashboard, authentication, and ship management foundation. Other modules are planned extensions and are not necessarily fully implemented.
+
+## Technologies Used
+
+- **Backend:** PHP
+- **Database:** MySQL
+- **Frontend:** HTML5, CSS3, JavaScript
+- **Local Server:** XAMPP
+- **Database Management:** phpMyAdmin
+
+## Project Structure
+
+```text
 PortFlow/
 │
 ├── assets/
@@ -44,86 +76,90 @@ PortFlow/
 │   └── js/
 │
 ├── auth/
-│   └── login.php
 │
 ├── config/
-│   └── database.php
 │
 ├── dashboard/
-│   └── index.php
 │
 ├── database/
 │   └── portflow.sql
 │
 ├── includes/
-│   ├── auth.php
-│   ├── header.php
-│   ├── sidebar.php
-│   └── footer.php
 │
 ├── ships/
-│   └── index.php
 │
 ├── setup.php
 ├── index.php
 └── README.md
-Installation and Setup
+```
+
+## Installation and Setup
+
 Follow these steps to run PortFlow locally:
 
-Install XAMPP.
+1. Install [XAMPP](https://www.apachefriends.org/).
+2. Open the XAMPP Control Panel.
+3. Start Apache and MySQL.
+4. Copy the `PortFlow` project folder into:
 
-Open the XAMPP Control Panel.
+   `C:\xampp\htdocs\`
 
-Start Apache and MySQL.
+5. Open phpMyAdmin:
 
-Copy the PortFlow folder into:
+   `http://localhost/phpmyadmin`
 
-C:\xampp\htdocs\
+6. Import the SQL database file:
 
-Open phpMyAdmin:
+   `database/portflow.sql`
 
-http://localhost/phpmyadmin
+7. Open the database configuration file:
 
-Import the SQL file:
+   `config/database.php`
 
-database/portflow.sql
+8. Verify the database connection settings.
 
-Open config/database.php and verify the database connection settings.
+   Default XAMPP settings:
 
-Default XAMPP settings:
+   - **Host:** localhost
+   - **Database:** portflow
+   - **Username:** root
+   - **Password:** Empty
 
-Host: localhost
-Database: portflow
-Username: root
-Password: Empty
-Open the setup page once:
+9. If required, run the setup page once:
 
-http://localhost/PortFlow/setup.php
+   `http://localhost/PortFlow/setup.php`
 
-Access the application:
+10. Open the application:
 
-http://localhost/PortFlow/
+    `http://localhost/PortFlow/`
 
-Demo Administrator Account
-Use the following credentials to access the application:
+## Demo Administrator Account
 
-Email: admin@portflow.local
-Password: PortFlow@123
-For security reasons, change the demo password before deployment and remove or restrict access to setup.php after creating the administrator account.
+If the demo administrator account is configured in the project, use:
 
-Future Improvements
+- **Email:** admin@portflow.local
+- **Password:** PortFlow@123
+
+Change the demo password before deployment. Remove or restrict access to `setup.php` after initial setup.
+
+## Future Improvements
+
 Future versions of PortFlow can include:
 
-Complete CRUD operations for all management modules.
-Role-based access control for administrators, managers, and operators.
-Advanced search and filtering.
-Reports and data export.
-Audit logs and activity tracking.
-Improved validation and security.
-Automated testing.
-Project Purpose
-PortFlow is an academic web application project that demonstrates how information technology can support the management and organization of commercial port operations.
+- Complete management operations for all modules.
+- Role-based access control.
+- Advanced search and filtering.
+- Reports and data export.
+- Activity tracking and audit logs.
+- Improved security and validation.
+- Automated testing.
+
+## Project Purpose
+
+PortFlow is an academic web application project that demonstrates how information technology can support the organization and management of commercial port operations.
 
 The project provides an initial foundation that can be extended with additional features and modules.
 
-PortFlow – Commercial Port Management System
+## Author
+
+**PortFlow – Commercial Port Management System**
